@@ -1,0 +1,16 @@
+{
+  "name": "futebol-de-botao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Futebol de botão 2D online para até 6 jogadores",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
